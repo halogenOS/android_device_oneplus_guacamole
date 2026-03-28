@@ -1,0 +1,16 @@
+android_app {
+    name: "PopupCameraController",
+    srcs: ["src/**/*.kt"],
+    sdk_version: "system_current",
+    privileged: true,
+    certificate: "platform",
+    vendor: true,
+
+    static_libs: [
+        "vendor.oplus.hardware.popupcamera-V1-java",
+    ],
+
+    optimize: {
+        proguard_flags_files: ["proguard.flags"],
+    },
+}

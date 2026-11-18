@@ -3,6 +3,10 @@
 // SPDX-License-Identifier: Apache-2.0
 //
 
+package {
+    default_applicable_licenses: ["device_oneplus_guacamole_license"],
+}
+
 runtime_resource_overlay {
     name: "OPlusSettingsProviderResTarget",
     vendor: true,

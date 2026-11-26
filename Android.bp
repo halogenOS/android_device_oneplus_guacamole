@@ -11,7 +11,16 @@ license {
     license_text: [":Apache-2.0-License-Text"],
 }
 
-// The files of the stock firmware of the phone, and init/fstab.qcom, which has no license we know.
+// The Linux Foundation file init/fstab.qcom, whose disclaimer starts with THIS SOFTWARE IS
+// PROVIDED "AS IS". The license text holds the copyright line of that file.
+license {
+    name: "device_oneplus_guacamole_bsd_3_clause_as_is_license",
+    visibility: [":__subpackages__"],
+    license_kinds: ["SPDX-license-identifier-BSD-3-Clause"],
+    license_text: ["LICENSE_BSD-3-Clause-as-is"],
+}
+
+// The files of the stock firmware of the phone.
 license {
     name: "device_oneplus_guacamole_unfree_license",
     visibility: [":__subpackages__"],

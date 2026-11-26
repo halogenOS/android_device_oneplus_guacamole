@@ -4,7 +4,7 @@
 //
 
 package {
-    default_applicable_licenses: ["device_oneplus_guacamole_unfree_license"],
+    default_applicable_licenses: ["device_oneplus_guacamole_bsd_3_clause_as_is_license"],
 }
 
 prebuilt_etc {

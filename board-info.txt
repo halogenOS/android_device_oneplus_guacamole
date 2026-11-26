@@ -1,1 +1,4 @@
 require board=msmnile|OnePlus7Pro
+require-for-product:msmnile has-slot:system=yes
+require-for-product:msmnile variant=SDM UFS
+require-for-product:msmnile partition-type:op2=raw

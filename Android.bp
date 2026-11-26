@@ -11,8 +11,9 @@ license {
     license_text: [":Apache-2.0-License-Text"],
 }
 
-// The Linux Foundation file init/fstab.qcom, whose disclaimer starts with THIS SOFTWARE IS
-// PROVIDED "AS IS". The license text holds the copyright line of that file.
+// The Linux Foundation files init/fstab.qcom and the power profile of OPlusFrameworksResTarget,
+// whose disclaimer starts with THIS SOFTWARE IS PROVIDED "AS IS". The license text holds the
+// copyright lines of those files.
 license {
     name: "device_oneplus_guacamole_bsd_3_clause_as_is_license",
     visibility: [":__subpackages__"],

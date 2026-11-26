@@ -4,7 +4,7 @@
 //
 
 package {
-    default_applicable_licenses: ["device_oneplus_guacamole_unfree_license"],
+    default_applicable_licenses: ["device_oneplus_guacamole_license"],
 }
 
 runtime_resource_overlay {

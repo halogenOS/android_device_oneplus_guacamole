@@ -4,3 +4,34 @@
 package {
     default_applicable_licenses: ["device_oneplus_guacamole_unfree_license"],
 }
+
+// The files below are files of the stock firmware OnePlus7Pro-firmware-H.41 of sm8150-common, some
+// of them with our edits. fetch-public-sources places each file from its stock copy, applying the
+// delta file of our edit where one is named; its write-deltas command writes the delta files again
+// after an edit.
+
+public_source_file {
+    src: "audio_platform_info.xml",
+    from: "OnePlus7Pro-firmware-H.41",
+    path: "odm/etc/audio_platform_info.xml",
+    sha256: "a29a255af415ebc115a91704219fda22dc5d575f3d671f80650107bf7c7697e5",
+    size: 58647,
+    delta: "audio_platform_info.xml.delta.json",
+}
+
+public_source_file {
+    src: "mixer_paths.xml",
+    from: "OnePlus7Pro-firmware-H.41",
+    path: "odm/etc/mixer_paths.xml",
+    sha256: "7acbf83394e21fa90be16259891fd0fc849ee9f49e640d9331bd37027d4e7dbc",
+    size: 175366,
+    delta: "mixer_paths.xml.delta.json",
+}
+
+public_source_file {
+    src: "sound_trigger_mixer_paths.xml",
+    from: "OnePlus7Pro-firmware-H.41",
+    path: "odm/etc/sound_trigger_mixer_paths.xml",
+    sha256: "3f9660b7fd1973f9942926fc57287f432109068f6f3b093a9ecc3c285aaff828",
+    size: 20888,
+}

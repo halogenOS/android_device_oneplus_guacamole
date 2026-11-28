@@ -1,5 +1,8 @@
 soong_namespace {
-    imports: ["hardware/oplus"],
+    imports: [
+        "device/oneplus/sm8150-common",
+        "hardware/oplus",
+    ],
 }
 
 // Each directory lists its licenses in a package of its own. A package here would also give its
